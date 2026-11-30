@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+dist-electron/
+*.bak
+*.pem
+*.key
+*serviceAccount*.json
+*service-account*.json
+.DS_Store
+Thumbs.db
